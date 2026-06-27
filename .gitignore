@@ -1,6 +1,4 @@
-# Virtual environment
 .venv/
-venv/
-
-# Environment variables
 .env
+.ipynb_checkpoints/
+__pycache__/
